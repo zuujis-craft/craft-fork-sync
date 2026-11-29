@@ -35,7 +35,7 @@ jobs:
           status-file: STATUS.md
           ignore-events: schedule    # nightly jobs on main's tip shouldn't un-green a commit that passed on push
           # FreeBSD: 1.5-3 h jobs, usually cancelled by the next push. SonarCloud: storytold's own scans,
-          # which the forks don't run (zuujis-craft/craft-sonar scans them into our own organization).
+          # which the forks don't run (we don't use SonarCloud).
           ignore-checks: "*FreeBSD*, *SonarCloud*"
           docs-paths: |               # commits touching only these get no CI; take them along
             *.md
@@ -44,7 +44,7 @@ jobs:
             LICENSE*
 
       # storytold's SonarCloud workflows report to storytold's organization and need its token, so
-      # they only fail here; zuujis-craft/craft-sonar scans the forks instead. Switch off any that a
+      # they only fail here (we don't use SonarCloud). Switch off any that a
       # sync brought in.
       - name: Switch off storytold's SonarCloud workflows
         if: always() && !inputs.dry_run
