@@ -8,7 +8,7 @@ addEventListener("scheduled", (event) => {
 
 async function dispatch() {
   const res = await fetch(
-    "https://api.github.com/repos/zuujiscom/craft-fork-sync/actions/workflows/sync.yml/dispatches",
+    "https://api.github.com/repos/zuujis-craft/craft-fork-sync/actions/workflows/sync.yml/dispatches",
     {
       method: "POST",
       headers: {

@@ -25,17 +25,17 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Fast-forward forks to green upstream main
-        uses: zuujiscom/green-fork-sync@v1
+        uses: zuujis-craft/green-fork-sync@v1
         with:
           token: ${{ secrets.SYNC_TOKEN }}
           upstream-owner: storytold
-          fork-owner: zuujiscom
+          fork-owner: zuujis-craft
           repos-file: repos.txt
           dry-run: ${{ inputs.dry_run && 'true' || 'false' }}
           status-file: STATUS.md
           ignore-events: schedule    # nightly jobs on main's tip shouldn't un-green a commit that passed on push
           # FreeBSD: 1.5-3 h jobs, usually cancelled by the next push. SonarCloud: storytold's own scans,
-          # which the forks don't run (zuujiscom/craft-sonar scans them into our own organization).
+          # which the forks don't run (zuujis-craft/craft-sonar scans them into our own organization).
           ignore-checks: "*FreeBSD*, *SonarCloud*"
           docs-paths: |               # commits touching only these get no CI; take them along
             *.md
@@ -44,7 +44,7 @@ jobs:
             LICENSE*
 
       # storytold's SonarCloud workflows report to storytold's organization and need its token, so
-      # they only fail here; zuujiscom/craft-sonar scans the forks instead. Switch off any that a
+      # they only fail here; zuujis-craft/craft-sonar scans the forks instead. Switch off any that a
       # sync brought in.
       - name: Switch off storytold's SonarCloud workflows
         if: always() && !inputs.dry_run
@@ -52,10 +52,10 @@ jobs:
           GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
         run: |
           grep -v '^\s*\(#\|$\)' repos.txt | while read -r repo; do
-            gh api "repos/zuujiscom/$repo/actions/workflows?per_page=100" \
+            gh api "repos/zuujis-craft/$repo/actions/workflows?per_page=100" \
               -q '.workflows[] | select(.state == "active" and (.path | test("sonar"; "i"))) | "\(.id) \(.path)"' |
             while read -r id path; do
-              gh api -X PUT "repos/zuujiscom/$repo/actions/workflows/$id/disable" --silent \
+              gh api -X PUT "repos/zuujis-craft/$repo/actions/workflows/$id/disable" --silent \
                 && echo "$repo: switched off $path" \
                 || echo "::warning::$repo: couldn't switch off $path (SYNC_TOKEN needs Actions read and write)"
             done
