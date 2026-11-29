@@ -5,6 +5,8 @@ Keeps the zuujis-craft forks of the [storytold](https://github.com/storytold) re
 [cron-worker/](cron-worker/worker.js), because GitHub's own schedule skips most runs) it runs
 [green-fork-sync](https://github.com/zuujis-craft/green-fork-sync), which moves each fork's
 `main` to the newest upstream commit whose CI checks all passed.
+The repos in `repos-no-ci.txt` run no CI upstream, so their forks simply fast-forward to storytold's
+`main`.
 
 Results are in each run's summary and in [STATUS.md](STATUS.md), which is updated at most every
 6 hours (straight away when an error appears or clears).

@@ -43,6 +43,26 @@ jobs:
             docs/*
             LICENSE*
 
+      # These storytold repos run no CI at all, so no commit is ever green: follow storytold's main as it is.
+      # Fast-forward only: a fork that has commits of its own is left alone and reported.
+      - name: Fast-forward forks without CI to upstream main
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          grep -v '^\s*\(#\|$\)' repos-no-ci.txt | while read -r repo; do
+            up=$(gh api "repos/storytold/$repo/commits/main" -q .sha) || { echo "::warning::$repo: can't read storytold main"; continue; }
+            fork=$(gh api "repos/zuujis-craft/$repo/commits/main" -q .sha) || { echo "::warning::$repo: can't read fork main"; continue; }
+            [ "$up" = "$fork" ] && { echo "$repo: up to date"; continue; }
+            read -r ahead behind < <(gh api "repos/storytold/$repo/compare/$up...$fork" -q '"\(.ahead_by) \(.behind_by)"')
+            if [ "$ahead" != 0 ]; then echo "::warning::$repo: fork main has $ahead commits of its own; not moved"; continue; fi
+            if [ "$DRY_RUN" = true ]; then echo "$repo: would move $behind commits to ${up:0:8}"; continue; fi
+            gh api -X PATCH "repos/zuujis-craft/$repo/git/refs/heads/main" -f sha="$up" -F force=false --silent \
+              && echo "$repo: moved $behind commits to ${up:0:8}" \
+              || echo "::warning::$repo: couldn't move main (is it in SYNC_TOKEN's repository list?)"
+          done
+
       # storytold's SonarCloud workflows report to storytold's organization and need its token, so
       # they only fail here (we don't use SonarCloud). Switch off any that a
       # sync brought in.

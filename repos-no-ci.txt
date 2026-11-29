@@ -1,0 +1,4 @@
+# storytold repos with no CI: followed as they are (see "Fast-forward forks without CI" in sync.yml)
+cadcraft-corpus
+craft-skills
+crafthub
