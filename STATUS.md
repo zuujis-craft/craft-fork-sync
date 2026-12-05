@@ -4,7 +4,7 @@
 |---|---|---|
 | [anicraft](https://github.com/zuujis-craft/anicraft) | `2be37146` | up to date |
 | [artcraft](https://github.com/zuujis-craft/artcraft) | `02f782f2` | up to date |
-| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `924566eb` | waiting: no newer green commit |
+| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `b80df692` | moved 1 commits to b80df692 |
 | [artcraftx](https://github.com/zuujis-craft/artcraftx) | `fba78de4` | up to date |
 | [autocraft](https://github.com/zuujis-craft/autocraft) | `ba0c4386` | up to date |
 | [cadcraft](https://github.com/zuujis-craft/cadcraft) | `0fcbe92a` | up to date |
@@ -26,10 +26,7 @@
 | [designcraft](https://github.com/zuujis-craft/designcraft) | `48f8430d` | up to date |
 | [effectcraft](https://github.com/zuujis-craft/effectcraft) | `0702e315` | up to date |
 | [effectcraft-corpus](https://github.com/zuujis-craft/effectcraft-corpus) | `b4ab63f6` | up to date |
-| [figcraft](https://github.com/zuujis-craft/figcraft) | `` | ERROR GET repos/storytold/figcraft/compare/c279c0a928f02ce90957c986156974fe86aa8e98...d84e70443788b70294b73804aef2a4b23a82e9d6: {
-  "message": "Server Error"
-}
-gh: Server Error |
+| [figcraft](https://github.com/zuujis-craft/figcraft) | `a751ae96` | waiting: no newer green commit |
 | [filmcraft](https://github.com/zuujis-craft/filmcraft) | `d69e50cb` | up to date |
 | [gridcraft](https://github.com/zuujis-craft/gridcraft) | `44e40fd6` | up to date |
 | [lightcraft](https://github.com/zuujis-craft/lightcraft) | `79cb3989` | up to date |
