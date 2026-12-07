@@ -4,7 +4,7 @@
 |---|---|---|
 | [anicraft](https://github.com/zuujis-craft/anicraft) | `2be37146` | up to date |
 | [artcraft](https://github.com/zuujis-craft/artcraft) | `02f782f2` | up to date |
-| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `7f9bc588` | moved 1 commits to 7f9bc588 |
+| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `7f9bc588` | up to date |
 | [artcraftx](https://github.com/zuujis-craft/artcraftx) | `fba78de4` | up to date |
 | [autocraft](https://github.com/zuujis-craft/autocraft) | `0832c280` | waiting: no newer green commit |
 | [cadcraft](https://github.com/zuujis-craft/cadcraft) | `787864e0` | up to date |
@@ -26,20 +26,17 @@
 | [designcraft](https://github.com/zuujis-craft/designcraft) | `4a5e9218` | up to date |
 | [effectcraft](https://github.com/zuujis-craft/effectcraft) | `0bb45e97` | waiting: no newer green commit |
 | [effectcraft-corpus](https://github.com/zuujis-craft/effectcraft-corpus) | `b4ab63f6` | up to date |
-| [figcraft](https://github.com/zuujis-craft/figcraft) | `` | ERROR GET repos/storytold/figcraft/commits/ace2a2c950857a987084b7474042bb37996f9ac3/check-runs?filter=latest&per_page=100&page=1: {
-  "message": "Server Error"
-}
-gh: Server Error |
+| [figcraft](https://github.com/zuujis-craft/figcraft) | `64eba6c4` | waiting: no newer green commit |
 | [filmcraft](https://github.com/zuujis-craft/filmcraft) | `5997f09e` | up to date |
 | [gridcraft](https://github.com/zuujis-craft/gridcraft) | `a00dfeda` | up to date |
-| [lightcraft](https://github.com/zuujis-craft/lightcraft) | `15592e2d` | waiting: no newer green commit |
+| [lightcraft](https://github.com/zuujis-craft/lightcraft) | `b5f2f8a6` | moved 11 commits to b5f2f8a6 |
 | [materialcraft](https://github.com/zuujis-craft/materialcraft) | `d0758e3d` | waiting: no newer green commit |
 | [pdfcraft](https://github.com/zuujis-craft/pdfcraft) | `1c13cd68` | up to date |
-| [photocraft](https://github.com/zuujis-craft/photocraft) | `5d6de33d` | moved 25 commits to 5d6de33d |
+| [photocraft](https://github.com/zuujis-craft/photocraft) | `5d6de33d` | up to date |
 | [photocraft-corpus](https://github.com/zuujis-craft/photocraft-corpus) | `c08e9b5a` | up to date |
 | [soundcraft](https://github.com/zuujis-craft/soundcraft) | `baaa1e08` | up to date |
 | [stencilcraft](https://github.com/zuujis-craft/stencilcraft) | `60c916c1` | up to date |
-| [texturecraft](https://github.com/zuujis-craft/texturecraft) | `0d474cd0` | moved 4 commits to 0d474cd0 |
+| [texturecraft](https://github.com/zuujis-craft/texturecraft) | `0d474cd0` | waiting: no newer green commit |
 | [tokencraft](https://github.com/zuujis-craft/tokencraft) | `f3d08284` | waiting: no newer green commit |
 | [vectorcraft](https://github.com/zuujis-craft/vectorcraft) | `71a118a8` | waiting: no newer green commit |
-| [wordcraft](https://github.com/zuujis-craft/wordcraft) | `3abcdfe2` | moved 2 commits to 3abcdfe2 |
+| [wordcraft](https://github.com/zuujis-craft/wordcraft) | `3abcdfe2` | waiting: no newer green commit |
