@@ -4,10 +4,10 @@
 |---|---|---|
 | [anicraft](https://github.com/zuujis-craft/anicraft) | `3466648a` | up to date |
 | [artcraft](https://github.com/zuujis-craft/artcraft) | `14fefebf` | up to date |
-| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `e30792a6` | waiting: no newer green commit |
+| [artcraft-services](https://github.com/zuujis-craft/artcraft-services) | `f2542730` | waiting: no newer green commit |
 | [artcraftx](https://github.com/zuujis-craft/artcraftx) | `fba78de4` | up to date |
-| [autocraft](https://github.com/zuujis-craft/autocraft) | `7251b737` | up to date |
-| [cadcraft](https://github.com/zuujis-craft/cadcraft) | `3a0d1da2` | up to date |
+| [autocraft](https://github.com/zuujis-craft/autocraft) | `687d01b4` | up to date |
+| [cadcraft](https://github.com/zuujis-craft/cadcraft) | `8273ef22` | up to date |
 | [craft-ai-integrations](https://github.com/zuujis-craft/craft-ai-integrations) | `145a4f1c` | up to date |
 | [craft-anything](https://github.com/zuujis-craft/craft-anything) | `46ed8278` | up to date |
 | [craft-arc-runner](https://github.com/zuujis-craft/craft-arc-runner) | `0c60ab10` | up to date |
@@ -23,20 +23,20 @@
 | [craft-repo-status-app](https://github.com/zuujis-craft/craft-repo-status-app) | `b35f4913` | up to date |
 | [craft-wiki](https://github.com/zuujis-craft/craft-wiki) | `72f68ac1` | waiting: no newer green commit |
 | [deckcraft](https://github.com/zuujis-craft/deckcraft) | `720c81d9` | up to date |
-| [designcraft](https://github.com/zuujis-craft/designcraft) | `9562e5ca` | moved 9 commits to 9562e5ca |
+| [designcraft](https://github.com/zuujis-craft/designcraft) | `7fa387ae` | up to date |
 | [effectcraft](https://github.com/zuujis-craft/effectcraft) | `c365cc90` | up to date |
 | [effectcraft-corpus](https://github.com/zuujis-craft/effectcraft-corpus) | `b4ab63f6` | up to date |
-| [figcraft](https://github.com/zuujis-craft/figcraft) | `3edf3755` | waiting: no newer green commit |
-| [filmcraft](https://github.com/zuujis-craft/filmcraft) | `7fb9700f` | waiting: no newer green commit |
+| [figcraft](https://github.com/zuujis-craft/figcraft) | `49f67aea` | up to date |
+| [filmcraft](https://github.com/zuujis-craft/filmcraft) | `c8f425c7` | waiting: no newer green commit |
 | [gridcraft](https://github.com/zuujis-craft/gridcraft) | `a13d6261` | up to date |
-| [lightcraft](https://github.com/zuujis-craft/lightcraft) | `97d2fe48` | up to date |
+| [lightcraft](https://github.com/zuujis-craft/lightcraft) | `f888da8e` | up to date |
 | [materialcraft](https://github.com/zuujis-craft/materialcraft) | `3327c6f4` | waiting: no newer green commit |
 | [pdfcraft](https://github.com/zuujis-craft/pdfcraft) | `4ba16384` | up to date |
-| [photocraft](https://github.com/zuujis-craft/photocraft) | `2aef3934` | moved 27 commits to 2aef3934 |
+| [photocraft](https://github.com/zuujis-craft/photocraft) | `d26c44c2` | moved 6 commits to d26c44c2 |
 | [photocraft-corpus](https://github.com/zuujis-craft/photocraft-corpus) | `c08e9b5a` | up to date |
-| [soundcraft](https://github.com/zuujis-craft/soundcraft) | `6d26c331` | up to date |
+| [soundcraft](https://github.com/zuujis-craft/soundcraft) | `b85d3a53` | up to date |
 | [stencilcraft](https://github.com/zuujis-craft/stencilcraft) | `de655a65` | up to date |
 | [texturecraft](https://github.com/zuujis-craft/texturecraft) | `9db7c11b` | up to date |
 | [tokencraft](https://github.com/zuujis-craft/tokencraft) | `2190340b` | up to date |
-| [vectorcraft](https://github.com/zuujis-craft/vectorcraft) | `d2f37fd5` | waiting: no newer green commit |
-| [wordcraft](https://github.com/zuujis-craft/wordcraft) | `286aa144` | up to date |
+| [vectorcraft](https://github.com/zuujis-craft/vectorcraft) | `2d329cf1` | waiting: no newer green commit |
+| [wordcraft](https://github.com/zuujis-craft/wordcraft) | `4c24ff64` | waiting: no newer green commit |
